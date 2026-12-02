@@ -111,6 +111,19 @@
     tile.addEventListener("click", () => openLightbox(index));
   });
 
+  // Resilient retry if a mobile connection blips while loading an image
+  document.querySelectorAll("img").forEach((img) => {
+    img.addEventListener("error", () => {
+      const retries = Number(img.dataset.retries || "0");
+      if (retries >= 2 || !img.getAttribute("src")) return;
+      img.dataset.retries = String(retries + 1);
+      const baseSrc = img.getAttribute("src").split("?")[0];
+      setTimeout(() => {
+        img.src = `${baseSrc}?retry=${retries + 1}`;
+      }, 450 * (retries + 1));
+    });
+  });
+
   closeBtn.addEventListener("click", closeLightbox);
   prevBtn.addEventListener("click", () => renderProject(projectIndex - 1, 0));
   nextBtn.addEventListener("click", () => renderProject(projectIndex + 1, 0));
