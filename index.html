@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Apple — Graphic Designer &amp; Illustrator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="site-main" id="home">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="divider-short" aria-hidden="true"></div>
+
+      <div class="avatar-wrap">
+        <div class="avatar-frame">
+          <img src="assets/profile-mr-apple.webp" alt="Mr. Apple Profile Picture" />
+        </div>
+      </div>
+
+      <h1 class="hero-title">Mr. Apple</h1>
+      <p class="hero-subtitle">Graphic Designer and Illustrator</p>
+
+      <div class="divider-short" aria-hidden="true"></div>
+
+      <div class="cta-wrap">
+        <a href="#work" class="cta-btn">See Portfolio</a>
+      </div>
+
+      <div class="divider-tall" aria-hidden="true"></div>
+    </header>
+
+    <!-- Card 1: Featured Showcase -->
+    <section class="portfolio-card" id="work" aria-label="Featured Banners, Mockups and Thumbnails">
+      <div class="section-header">
+        <h2 class="section-heading">Featured Showcase</h2>
+        <p class="section-sub">3D product mockups, book covers, web banners &amp; thumbnails — click any card to view variations</p>
+      </div>
+
+      <div class="wide-stack">
+        <!-- Collapsed 3-variation card: Legendary Life 3D Mockups -->
+        <div class="tile-wrap has-variations">
+          <button
+            class="work-tile"
+            type="button"
+            data-title="Legendary Life — 3D Packaging Mockups"
+            data-tag="3D Mockup"
+            data-variations='[
+              {"src":"assets/legendary-life-mockup-teal.jpg","label":"Teal Scene"},
+              {"src":"assets/legendary-life-mockup-studio-1.jpg","label":"Studio Render I"},
+              {"src":"assets/legendary-life-mockup-studio-2.jpg","label":"Studio Render II"}
+            ]'
+          >
+            <span class="variation-badge">&#10022; 3 Variations</span>
+            <div class="wide-media">
+              <img src="assets/legendary-life-mockup-teal.jpg" alt="Legendary Life 3D Packaging Mockups" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Legendary Life — 3D Packaging Mockups</span>
+              <div class="tile-tag-row">
+                <span class="tile-tag">3D Mockup</span>
+                <span class="tile-hint">Click to view 3 variations &rarr;</span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Collapsed 2-variation card: Government Contracting Book Cover + 3D Mockup -->
+        <div class="tile-wrap has-variations">
+          <button
+            class="work-tile"
+            type="button"
+            data-title="Government Contracting — Book Cover &amp; Mockup"
+            data-tag="Book Design"
+            data-variations='[
+              {"src":"assets/gov-contracting-book-mockup.jpg","label":"3D Hardcover"},
+              {"src":"assets/gov-contracting-book-cover.jpg","label":"Flat Cover"}
+            ]'
+          >
+            <span class="variation-badge">&#10022; 2 Variations</span>
+            <div class="wide-media">
+              <img src="assets/gov-contracting-book-mockup.jpg" alt="Government Contracting Book Cover and 3D Mockup" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Government Contracting — Book &amp; 3D Mockup</span>
+              <div class="tile-tag-row">
+                <span class="tile-tag">Book Design</span>
+                <span class="tile-hint">Click to view 2 variations &rarr;</span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button
+            class="work-tile"
+            type="button"
+            data-title="The Rise Of Buddha — Gaming Thumbnail"
+            data-tag="Thumbnail"
+          >
+            <div class="wide-media">
+              <img src="assets/valorant-buddha-thumbnail.jpg" alt="The Rise Of Buddha Gaming Thumbnail" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">The Rise Of Buddha — Gaming Thumbnail</span>
+              <div class="tile-tag-row">
+                <span class="tile-tag">Thumbnail</span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button
+            class="work-tile"
+            type="button"
+            data-title="Vika Realtor Miami — Panoramic Banner"
+            data-tag="Banner"
+          >
+            <div class="wide-media panoramic">
+              <img src="assets/vika-realtor-miami-banner.png" alt="Vika Realtor Miami Illustrated Banner" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Vika Realtor Miami — Panoramic Banner</span>
+              <div class="tile-tag-row">
+                <span class="tile-tag">Banner</span>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card 2: Print, Packaging & Flyers -->
+    <section class="portfolio-card" id="print" aria-label="Print, Packaging and Flyers">
+      <div class="section-header">
+        <h2 class="section-heading">Print, Packaging &amp; Flyers</h2>
+        <p class="section-sub">Product mockups, pouch packaging, company banners &amp; commercial flyers</p>
+      </div>
+
+      <!-- Uniform 3x3 Grid (9 items) + Full-Width Amrit Foods Mockup Footer -->
+      <div class="work-grid">
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Legendary Life — Watermelon Gum (Boy)" data-tag="Packaging">
+            <div class="grid-media">
+              <img src="assets/legendary-life-watermelon.png" alt="Legendary Life Watermelon Resistance Gum Pouch (Boy Variant)" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Legendary Life — Watermelon Gum (Boy)</span>
+              <div class="tile-tag-row"><span class="tile-tag">Packaging</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Legendary Life — Vanilla Gum (Girl)" data-tag="Packaging">
+            <div class="grid-media">
+              <img src="assets/legendary-life-vanilla.png" alt="Legendary Life Vanilla Resistance Gum Pouch (Girl Variant)" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Legendary Life — Vanilla Gum (Girl)</span>
+              <div class="tile-tag-row"><span class="tile-tag">Packaging</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap has-variations">
+          <button
+            class="work-tile"
+            type="button"
+            data-title="Complete Disability Services — Banners"
+            data-tag="Company Banner"
+            data-variations='[
+              {"src":"assets/cds-allied-health-banner-1.png","label":"Banner Concept I"},
+              {"src":"assets/cds-allied-health-banner-2.jpg","label":"Banner Concept II"}
+            ]'
+          >
+            <span class="variation-badge">&#10022; 2 Variations</span>
+            <div class="grid-media">
+              <img src="assets/cds-allied-health-banner-1.png" alt="Complete Disability Services Allied Health Banners" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">CDS Allied Health — Banners</span>
+              <div class="tile-tag-row">
+                <span class="tile-tag">Company Banner</span>
+                <span class="tile-hint">2 concepts &rarr;</span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Organic Mushrooms — 250g Label" data-tag="Label">
+            <div class="grid-media">
+              <img src="assets/organic-mushrooms-label.png" alt="100% Organic Mushrooms 250gm Packaging Label" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Organic Mushrooms — 250g Label</span>
+              <div class="tile-tag-row"><span class="tile-tag">Label</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Patty's — Seasoned Salt Label" data-tag="Label">
+            <div class="grid-media">
+              <img src="assets/pattys-seasoned-salt-label.jpg" alt="Patty's All Purpose Seasoned Salt Label" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Patty's — Seasoned Salt Label</span>
+              <div class="tile-tag-row"><span class="tile-tag">Label</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Secret Desert Soapworks — Standee" data-tag="Standee">
+            <div class="grid-media">
+              <img src="assets/secret-desert-soapworks-banner.png" alt="Secret Desert Soapworks Roll-Up Standee" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Secret Desert Soapworks</span>
+              <div class="tile-tag-row"><span class="tile-tag">Standee</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Coral Homes — Real Estate Flyer" data-tag="Flyer">
+            <div class="grid-media">
+              <img src="assets/coral-homes-flyer.png" alt="Coral Homes Real Estate Promotional Flyer" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Coral Homes — Real Estate</span>
+              <div class="tile-tag-row"><span class="tile-tag">Flyer</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="LosMass Construction — Rental Ad" data-tag="Social Ad">
+            <div class="grid-media">
+              <img src="assets/losmass-construction-ad.jpg" alt="LosMass Construction Equipment Rental Ad" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">LosMass Construction Ad</span>
+              <div class="tile-tag-row"><span class="tile-tag">Social Ad</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="RSI Softech — Geospatial Infographic" data-tag="Infographic">
+            <div class="grid-media">
+              <img src="assets/rsi-softech-geospatial.png" alt="RSI Softech Geospatial Solutions Infographic" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">RSI Softech — Geospatial</span>
+              <div class="tile-tag-row"><span class="tile-tag">Infographic</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap span-full">
+          <button class="work-tile" type="button" data-title="Amrit Foods — 1KG Ghee Packaging" data-tag="Packaging">
+            <div class="wide-media">
+              <img src="assets/amrit-foods-ghee-label.png" alt="Amrit Foods Ghee 1KG Packaging Label" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Amrit Foods — 1KG Ghee Packaging</span>
+              <div class="tile-tag-row"><span class="tile-tag">Packaging</span></div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card 3: Branding & Illustrations (Symmetrical 2x2 Grid) -->
+    <section class="portfolio-card" id="illustrations" aria-label="Branding and Custom Illustrations">
+      <div class="section-header">
+        <h2 class="section-heading">Branding &amp; Illustrations</h2>
+        <p class="section-sub">Brand marks, character line-art &amp; mascot artwork</p>
+      </div>
+
+      <div class="work-grid-2">
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Renovel — Brand Identity" data-tag="Branding">
+            <div class="grid-media square">
+              <img src="assets/renovel-brand-mark.png" alt="Renovel Brand Identity Graphic" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Renovel — Brand Identity</span>
+              <div class="tile-tag-row"><span class="tile-tag">Branding</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Character Line-Art — Boy" data-tag="Line Art">
+            <div class="grid-media square">
+              <img src="assets/anime-character-male-lineart.jpg" alt="Anime Boy Character Line-Art" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Character Line-Art — Boy</span>
+              <div class="tile-tag-row"><span class="tile-tag">Line Art</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Character Line-Art — Girl" data-tag="Line Art">
+            <div class="grid-media square">
+              <img src="assets/anime-character-female-lineart.jpg" alt="Anime Girl Character Line-Art" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Character Line-Art — Girl</span>
+              <div class="tile-tag-row"><span class="tile-tag">Line Art</span></div>
+            </div>
+          </button>
+        </div>
+
+        <div class="tile-wrap">
+          <button class="work-tile" type="button" data-title="Mascot Puppy Line-Art" data-tag="Mascot">
+            <div class="grid-media square">
+              <img src="assets/puppy-character-lineart.jpg" alt="Puppy Character Line-Art" loading="lazy" />
+            </div>
+            <div class="tile-meta">
+              <span class="tile-title">Mascot Puppy Line-Art</span>
+              <div class="tile-tag-row"><span class="tile-tag">Mascot</span></div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card 4: About Me -->
+    <section class="portfolio-card about-card" id="aboutme" aria-label="About Mr. Apple">
+      <h2 class="section-heading">About Me</h2>
+      <p class="about-text">
+        Hi, I'm <strong>Mr. Apple</strong> — a Graphic Designer and Illustrator crafting product packaging, commercial flyers, brand identities, thumbnails, and custom character illustrations for brands and creators worldwide.
+      </p>
+      <div class="skills-row">
+        <span class="skill-pill">Packaging &amp; Labels</span>
+        <span class="skill-pill">Flyers &amp; Print</span>
+        <span class="skill-pill">Brand Identity</span>
+        <span class="skill-pill">Character Illustration</span>
+        <span class="skill-pill">Mascot Art</span>
+        <span class="skill-pill">3D Product Mockups</span>
+      </div>
+    </section>
+
+    <!-- Card 5: Contact -->
+    <section class="portfolio-card contact-card" id="contact" aria-label="Contact Mr. Apple">
+      <h2 class="contact-heading">Contact</h2>
+      <p class="contact-tagline">Let's turn your ideas into something unforgettable.</p>
+
+      <div class="contact-list">
+        <div class="contact-item">
+          <a
+            href="https://x.com/__princemyshkin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-icon-btn"
+            aria-label="X / Twitter @__princemyshkin"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a
+            href="https://x.com/__princemyshkin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link-text"
+          >@__princemyshkin</a>
+        </div>
+
+        <div class="contact-item">
+          <button
+            type="button"
+            class="contact-icon-btn"
+            id="copy-discord-btn"
+            data-copy="callmr.apple"
+            aria-label="Copy Discord username callmr.apple"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+          </button>
+          <span class="contact-link-text">
+            callmr.apple <span class="copy-badge" id="discord-copied">Copied!</span>
+          </span>
+        </div>
+
+        <div class="contact-item">
+          <a
+            href="mailto:princemyshkinindisguise@gmail.com"
+            class="contact-icon-btn"
+            aria-label="Send email to princemyshkinindisguise@gmail.com"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="contact-link-text"
+            id="copy-email-btn"
+            data-copy="princemyshkinindisguise@gmail.com"
+            aria-label="Copy email princemyshkinindisguise@gmail.com"
+          >
+            princemyshkinindisguise@gmail.com <span class="copy-badge" id="email-copied">Copied!</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Navigation -->
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <span class="footer-pipe" aria-hidden="true"></span>
+      <a href="#work">Projects</a>
+      <span class="footer-pipe" aria-hidden="true"></span>
+      <a href="#aboutme">About me</a>
+      <span class="footer-pipe" aria-hidden="true"></span>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-credit">Mr. Apple &mdash; Graphic Designer and Illustrator</div>
+  </main>
+
+  <!-- Interactive Lightbox Modal with Variation Switcher -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <div class="lightbox-info">
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <span class="lightbox-cat" id="lightbox-cat"></span>
+        </div>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+
+      <div class="lightbox-variations" id="lightbox-variations" aria-label="Project variations"></div>
+
+      <div class="lightbox-controls">
+        <button class="lightbox-nav-btn" id="lightbox-prev" type="button">&larr; Previous</button>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 18</span>
+        <button class="lightbox-nav-btn" id="lightbox-next" type="button">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
